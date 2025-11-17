@@ -1,0 +1,33 @@
+/* core FAQ styles (add or replace in src/styles/faq.css) */
+
+.faq-item { width: 100%; }
+
+.faq-question {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  border: 1px solid #f0f0f0;
+  border-radius: 14px;
+  padding: 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  cursor:pointer;
+  color:#222 !important;
+  text-align:left;
+}
+
+.faq-left { display:flex; align-items:center; gap:12px; }
+.faq-icon { background:#eef3ff; padding:10px; border-radius:12px; min-width:40px; display:inline-flex; align-items:center; justify-content:center; }
+.faq-title { font-weight:600; color:#222 !important; }
+
+.arrow { color:#444; }
+
+.faq-answer { display:none; color:#333; padding:12px 16px; line-height:1.6; }
+.faq-answer.open { display:block; }
+
+/* safety override to stop global rules from making button dark */
+button.faq-question, button.faq-question * {
+  background: transparent !important;
+  color: inherit !important;
+}

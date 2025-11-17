@@ -1,0 +1,83 @@
+/* src/styles/signup.css - replace entire file with this */
+
+.signup-page {
+  background: #f2e8da;
+  min-height: 100vh;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:60px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* card - wider and centered */
+.signup-card {
+  background:white;
+  width: 80%;             /* spreads across page */
+  max-width: 900px;       /* but remains readable on large screens */
+  padding:36px;
+  border-radius:16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  text-align:left;
+}
+
+/* page heading */
+.page-heading {
+  font-size: 28px;
+  margin: 0 0 6px;
+  color: #2f2f2f;
+  text-align: left;
+}
+
+/* main title smaller than heading */
+.signup-card h2 { margin:8px 0 4px; font-size:22px; color:#2f2f2f; }
+.signup-card .muted { color:#b86f4f; margin-bottom:18px; }
+
+/* labels above inputs */
+.signup-form label { display:block; margin-bottom:8px; color:#333; font-weight:600; font-size:15px; }
+
+/* inputs take full available width */
+.signup-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid #e4d9cd;
+  margin-top:6px;
+  font-size:15px;
+
+  /* force light input look (override global dark rules) */
+  background: #fff !important;
+  color: #222 !important;
+}
+
+/* radio and age layout */
+.row { display:flex; gap:12px; margin-top:6px; }
+.col { flex:1; }
+
+/* radio labels */
+.radio-row { display:flex; gap:12px; align-items:center; }
+.radio-row label { font-weight:500; color:#333; }
+
+/* main button */
+.primary {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  background: #f7a84b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.primary:disabled { opacity: 0.7; cursor: default; }
+
+/* status message */
+.status { margin-top:12px; text-align:center; color:#c0392b; }
+
+/* smaller screens */
+@media (max-width:760px) {
+  .signup-card { width: 95%; padding:20px; }
+  .row { flex-direction: column; }
+}

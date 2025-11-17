@@ -1,0 +1,38 @@
+/* src/styles/login.css */
+.login-page {
+  background: linear-gradient(to bottom, #f3e8d5, #efe6d9);
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.top-nav {
+  display:flex; justify-content:space-between; align-items:center;
+  padding:8px 40px; color:#1f2b35;
+}
+.top-nav .logo { font-weight:700; font-size:20px; }
+.top-nav nav .nav-link { margin-left:18px; color:#3f51ff; text-decoration:none; font-weight:600; }
+
+.login-card {
+  width:90%; max-width:640px; margin: 36px auto; background:white; border-radius:16px;
+  padding:28px; box-shadow: 0 12px 40px rgba(0,0,0,0.08); text-align:center;
+}
+
+.brand { margin:6px 0; font-size:34px; color:#1f2b35; }
+.sub { color:#b86f4f; margin-bottom:18px; }
+
+.login-form { text-align:left; max-width:520px; margin:0 auto; }
+.login-form label { display:block; margin-bottom:12px; font-weight:600; color:#222; }
+.login-form input { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6dcd2; margin-top:6px; }
+
+.signin-btn {
+  width:100%; margin-top:12px; padding:12px; background:#22313b; color:white; border:none; border-radius:8px; font-weight:700;
+}
+
+.signup-link { margin-top:12px; text-align:center; color:#b86f4f; }
+
+.error { margin-top:10px; color:#c0392b; font-weight:600; }
+
+/* transport icons bottom */
+.icons-row { display:flex; gap:12px; justify-content:center; margin-top:18px; color:#4a4a4a; }
+.transport-icon { background:#f7f6f4; padding:8px 14px; border-radius:16px; border:1px solid #eee; }
