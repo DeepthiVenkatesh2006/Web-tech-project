@@ -1,0 +1,23 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard {
+  padding: 2rem;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.stats, .live-tracking {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#vehicle-list p {
+  margin: 0.5rem 0;
+}
